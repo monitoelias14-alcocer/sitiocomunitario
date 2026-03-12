@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jóvenes por el Reciclaje – Fuentes y referencias.">
+  <title>Jóvenes por el Reciclaje</title>
+  <link rel="icon" type="image/png" href="img/img9.ico"> 
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+
+<nav class="nav" id="nav">
+  <div class="caja">
+    <a href="index.html" class="nav-logo">Jóvenes por el Reciclaje</a>
+    <button class="ham" id="ham" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-ul" id="navUl">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="problematica.html">Problemática</a></li>
+      <li><a href="reciclaje.html">Reciclaje</a></li>
+      <li><a href="Reciclaje cobay.html">Reciclaje COBAY</a></li>
+      <li><a href="galeria.html">Galería</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li><a href="fuentes.html" class="on">Fuentes</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+<section class="hero-pag">
+  <div class="caja">
+    <h1>Fuentes y<br>Referencias</h1>
+  </div>
+</section>
+
+
+<section class="sec">
+  <div class="caja" style="max-width:820px">
+
+    <h2 class="deco-titulo" style="margin-bottom:2.2rem">Bibliografía</h2>
+
+    <div class="fuentes reveal">
+
+      
+      <div class="fuente">
+        <p>
+          Menéndez , Carlos. (2025). <em>El manejo de residuos en Mérida: un creciente desafío para las autoridades</em>. Diario de Yucatán.<br>
+          <!-- Si es URL agrega: -->
+          <a href="https://www.yucatan.com.mx/merida/2025/07/22/el-manejo-de-residuos-en-merida-un-creciente-desafio-para-las-autoridades.html" target="_blank">Haz Click</a>
+        </p>
+      </div>
+
+      
+      <div class="fuente">
+        <p>
+          Ayuntamiento de Mérida. (s.f.).<em>Programa Puntos Verdes y reciclaje en Mérida.</em>. Gobierno Municipal de Mérida.<br>
+          <a href="https://merida.gob.mx/sustentable/punto_verde.php" target="_blank">Haz Click</a>
+        </p>
+      </div>
+
+      
+      <div class="fuente">
+        <p>
+          Recicladora MX. (s.f.). <em>Mega Punto Verde: centros de reciclaje en Mérida, Yucatán.<br>
+          <a href="https://recicladoramx.com/mega-punto-verde/" target="_blank">Haz Click</a>
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<footer>
+  <div class="caja">
+    <div class="footer-grid">
+      <div>
+        <h4>Jóvenes por el Reciclaje</h4>
+        <p>Proyecto escolar de concientización ambiental.<br>COBAY Plantel Santa Rosa · 2026.</p>
+      </div>
+      <div>
+        <h4>Datos del proyecto</h4>
+        <ul>
+          <li>Alumno: Alcocer Jimenez Elias Jasher</li>
+          <li>Semestre: 6to &nbsp;·&nbsp; Grupo: 6AM</li>
+          <li>Materia: TICS IV</li>
+          <li>Maestro: TSU David Fernando Chi Haas</li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Jóvenes por el Reciclaje &mdash; COBAY Plantel Santa Rosa</p>
+  </div>
+</footer>
+
+<script>
+  window.addEventListener('scroll', function () { document.getElementById('nav').classList.toggle('scroll', window.scrollY > 8); });
+  var ham = document.getElementById('ham'), ul = document.getElementById('navUl');
+  ham.addEventListener('click', function () { ul.classList.toggle('open'); ham.classList.toggle('open'); });
+  document.addEventListener('click', function (e) { if (!ham.contains(e.target) && !ul.contains(e.target)) { ul.classList.remove('open'); ham.classList.remove('open'); } });
+  var ro = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('vis'); ro.unobserve(e.target); } }); }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(function (el) { ro.observe(el); });
+</script>
+
+</body>
+</html>
